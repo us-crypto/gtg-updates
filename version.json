@@ -1,8 +1,6 @@
 {
-  "code": 2,
-  "engine": 1,
-  "version": "0.1.1",
-  "url": "https://raw.githubusercontent.com/us-crypto/gtg-updates/main/content.pck",
-  "size": 45299568,
-  "sha256": "094c01dafdc2c97c34bf89e3066c2ff22684f0d96b93581b1db58b69e7b3c1af"
+  "code": 3,
+  "engine": 2,
+  "version": "0.1.2",
+  "packs": {}
 }
