@@ -1,13 +1,20 @@
 {
- "code": 6,
+ "code": 7,
  "engine": 2,
- "version": "0.1.5",
+ "version": "0.1.6",
  "packs": {
   "5": {
    "windows": {
-    "url": "https://raw.githubusercontent.com/us-crypto/gtg-updates/main/packs/windows-5-to-6.pck",
-    "size": 76291392,
-    "sha256": "8461fb223b9ed273c5b0e9e765c6ae5b72b06c34875dbf13dadece9a1f306387"
+    "url": "https://raw.githubusercontent.com/us-crypto/gtg-updates/main/packs/windows-5-to-7.pck",
+    "size": 76298992,
+    "sha256": "42a6f69d83203506b1a0a612bcaad7463278bda48aeb3e40f97edc4152545c12"
+   }
+  },
+  "6": {
+   "windows": {
+    "url": "https://raw.githubusercontent.com/us-crypto/gtg-updates/main/packs/windows-6-to-7.pck",
+    "size": 153272,
+    "sha256": "2425eb2872181e4d662e42aa9a190a243b6345c9a4e901dbf291e2de6b8d1469"
    }
   }
  }
